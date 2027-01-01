@@ -1,0 +1,7 @@
+[
+  {"id": "commits", "prompt": "What changed in the last 3 commits?", "expected_tools": ["get_recent_commits"], "must_mention": ["payments"]},
+  {"id": "lint", "prompt": "Lint the project and summarise the worst problems.", "expected_tools": ["run_linter"], "must_mention": ["payments.py"]},
+  {"id": "tests", "prompt": "Do the tests pass? If not, what fails?", "expected_tools": ["run_tests"], "must_mention": ["fail"]},
+  {"id": "todos", "prompt": "Find all TODO comments in the code.", "expected_tools": ["find_todo_comments"], "must_mention": ["TODO"]},
+  {"id": "full_review", "prompt": "Do a full review of the latest commit.", "expected_tools": ["get_recent_commits", "get_diff", "run_linter", "run_tests"], "must_mention": ["payments.py"]}
+]

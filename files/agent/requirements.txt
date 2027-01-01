@@ -1,0 +1,4 @@
+mcp>=1.9,<2
+ollama>=0.5
+python-dotenv>=1.0
+streamlit>=1.35
